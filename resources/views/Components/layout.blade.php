@@ -27,9 +27,9 @@
                     </div>
                     <div class="hidden md:block">
                         <div class="ml-10 flex items-baseline space-x-4">
-                            <!-- Current: "bg-gray-950/50 text-white", Default: "text-gray-300 hover:bg-white/5 hover:text-white" -->
-                            <a href="/" aria-current="page" class="{{ request() -> is('/') ? 'bg-gray-950/50 text-white' :  'text-gray-300 hover:bg-white/5 hover:text-white'}} rounded-md px-3 py-2 text-sm font-medium">Home</a>
-                            <a href="/about" class="{{ request() -> is('about') ? 'bg-gray-950/50 text-white' :  'text-gray-300 hover:bg-white/5 hover:text-white'}} rounded-md px-3 py-2 text-sm font-medium">About</a>
+                            <x-navbarItem current="/">Home</x-navbarItem>
+                            <x-navbarItem current="about">About</x-navbarItem>
+                            <x-navbarItem current="fictions">Fictions</x-navbarItem>
                         </div>
                     </div>
                 </div>
@@ -103,7 +103,7 @@
     </header>
     <main>
         <div class="mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8">
-            <?php echo $slot ?>
+            {{ $slot }}
         </div>
     </main>
 </div>

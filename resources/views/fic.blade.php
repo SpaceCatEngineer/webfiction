@@ -1,6 +1,6 @@
 <x-layout>
     <x-slot:heading>
-        About Page
+        Fiction
     </x-slot:heading>
-    <h1>Hello a!</h1>
+    <h1>Fiction id: {{ $id }}</h1>
 </x-layout>
