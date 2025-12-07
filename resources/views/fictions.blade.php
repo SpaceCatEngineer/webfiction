@@ -6,8 +6,8 @@
     <ul>
         @foreach($fictions as $fiction)
             <li>
-                <p>{{ $fiction['name'] }}</p>
-                <a href="/fictions/{{ $fiction['id'] }}">View details</a>
+                <p>{{ $fiction->name }}</p>
+                <a href="/fictions/{{ $fiction->id }}">View details</a>
             </li>
         @endforeach
     </ul>
