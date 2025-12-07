@@ -27,7 +27,7 @@
                     </div>
                     <div class="hidden md:block">
                         <div class="ml-10 flex items-baseline space-x-4">
-                            <x-navbarItem current="/">Home</x-navbarItem>
+                            <x-navbarItem current="{{ route('home') }}">Home</x-navbarItem>
                             <x-navbarItem current="about">About</x-navbarItem>
                             <x-navbarItem current="{{ route('fictions.index') }}">Fictions</x-navbarItem>
                         </div>

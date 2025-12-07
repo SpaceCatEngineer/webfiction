@@ -3,9 +3,7 @@
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\FictionController;
 
-Route::get('/', function () {
-    return view('home');
-});
+Route::get('/', [FictionController::class, 'home'])->name('home');
 
 Route::get('/about', function () {
     return view('about');

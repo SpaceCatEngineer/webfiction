@@ -23,4 +23,8 @@ class FictionController extends Controller
         // route -> /create
         return view('create');
     }
+
+    public function home() {
+        return view('home');
+    }
 }
