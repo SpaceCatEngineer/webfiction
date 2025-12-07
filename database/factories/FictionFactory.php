@@ -3,6 +3,7 @@
 namespace Database\Factories;
 
 use Illuminate\Database\Eloquent\Factories\Factory;
+use App\Models\User;
 
 /**
  * @extends \Illuminate\Database\Eloquent\Factories\Factory<\App\Models\Fiction>
@@ -19,7 +20,8 @@ class FictionFactory extends Factory
         return [
             'name' => fake() -> name(),
             'content' => fake() -> realText(500),
-            'rating' => fake() -> numberBetween(1, 5)
+            'rating' => fake() -> numberBetween(1, 5),
+            'user_id' => User::inRandomOrder()->first() -> id,
         ];
     }
 }

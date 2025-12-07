@@ -12,6 +12,7 @@ Route::get('/about', function () {
 Route::get('/create', [FictionController::class, 'create'])->name('fictions.create');
 Route::get('/fictions', [FictionController::class, 'index'])->name('fictions.index');
 Route::get('/fictions/{id}', [FictionController::class, 'show'])->name('fictions.show');
+Route::get('/create', [FictionController::class, 'create'])->name('fictions.create');
 
 
 

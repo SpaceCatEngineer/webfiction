@@ -9,13 +9,13 @@ class FictionController extends Controller
 {
     public function index() {
         // route -> /fictions/
-        $fictions = Fiction::orderBy('created_at', 'desc')->get();
+        $fictions = Fiction::with('user')->orderBy('created_at', 'desc')->paginate(20);
         return view('fictions', ["fictions" => $fictions]);
     }
 
     public function show($id) {
         // route -> /fictions/{id}
-        $fiction = Fiction::findOrFail($id);
+        $fiction = Fiction::with('user')->findOrFail($id);
         return view('fic', ["fiction" => $fiction]);
     }
 

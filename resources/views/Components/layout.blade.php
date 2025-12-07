@@ -30,6 +30,7 @@
                             <x-navbarItem current="{{ route('home') }}">Home</x-navbarItem>
                             <x-navbarItem current="about">About</x-navbarItem>
                             <x-navbarItem current="{{ route('fictions.index') }}">Fictions</x-navbarItem>
+                            <x-navbarItem current="{{ route('fictions.create') }}">Create Fiction</x-navbarItem>
                         </div>
                     </div>
                 </div>

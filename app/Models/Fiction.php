@@ -7,7 +7,11 @@ use Illuminate\Database\Eloquent\Model;
 
 class Fiction extends Model
 {
-    protected $fillable = ["name", "content", "rating"];
+    protected $fillable = ["name", "content", "rating", "user_id"];
     /** @use HasFactory<\Database\Factories\FictionFactory> */
     use HasFactory;
+
+    public function user() {
+        return $this->belongsTo(User::class);
+    }
 }
