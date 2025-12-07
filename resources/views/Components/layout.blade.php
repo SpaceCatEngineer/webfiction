@@ -17,6 +17,11 @@
   <body class="h-full">
   ```
 -->
+@if(session('success'))
+    <div id="flash" class="p-4 text-center bg-green-50 text-green-500 font-bold">
+        {{ session('success') }}
+    </div>
+@endif
 <div class="min-h-full">
     <nav class="bg-gray-800/50">
         <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
