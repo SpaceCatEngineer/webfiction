@@ -1,3 +1,3 @@
 @props(['current' => '/'])
  <!--current - the currently opened page(default value is the home page)-->
-<a {{ $attributes }} href="{{ $current }}" class="{{ request() -> is( $current ) ? 'bg-gray-950/50 text-white' :  'text-gray-300 hover:bg-white/5 hover:text-white'}} rounded-md px-3 py-2 text-sm font-medium">{{ $slot }}</a>
+<a {{ $attributes }} href="{{ $current }}" class="text-black hover:bg-gray-600 rounded-md px-3 py-2 text-sm font-medium">{{ $slot }}</a>
